@@ -21,3 +21,5 @@ Reach a final score higher than the dealer without exceeding 21; or
 Let the dealer draw additional cards until their hand exceeds 21.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/BlackJack6.jpg/250px-BlackJack6.jpg)
+
+UPORABNI LINK https://en.wikipedia.org/wiki/Blackjack
